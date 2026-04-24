@@ -1,0 +1,118 @@
+"""
+# Reinforcement Learning-Based CPU Scheduling in Operating Systems
+
+## Overview
+
+This project compares traditional CPU scheduling algorithms with Reinforcement Learning (RL)-based scheduling approaches to improve CPU efficiency and reduce process waiting time.
+
+The system evaluates how intelligent scheduling decisions can outperform classical scheduling techniques using Q-Learning and Deep Q Networks (DQN).
+
+---
+
+## Objectives
+
+- Reduce Average Waiting Time
+- Reduce Average Turnaround Time
+- Reduce Average Response Time
+- Improve Throughput
+- Improve Fairness
+- Optimize CPU Utilization
+
+---
+
+## Algorithms Implemented
+
+### Traditional Scheduling Algorithms
+
+- First Come First Serve (FCFS)
+- Shortest Job First (SJF)
+- Priority Scheduling
+- Round Robin (RR)
+
+### Reinforcement Learning Algorithms
+
+- Q-Learning Scheduler
+- Deep Q Network (DQN) Scheduler
+
+---
+
+## Technologies Used
+
+- Python
+- Google Colab
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- PyTorch
+
+---
+
+## Performance Metrics
+
+The following metrics are used for evaluation:
+
+- Average Waiting Time
+- Average Turnaround Time
+- Average Response Time
+- Throughput
+- Makespan
+- Maximum Waiting Time
+
+---
+
+## How to Run
+
+### Run on Google Colab
+
+1. Open Google Colab
+2. Upload RL_CPU_Scheduling.ipynb
+3. Run all cells
+
+### Run Locally
+
+Install required libraries:
+
+pip install numpy matplotlib pandas torch seaborn tqdm
+
+Run the project:
+
+python RL_CPU_Scheduling.py
+
+---
+
+## Output Generated
+
+The project produces:
+
+- Performance comparison table
+- Reward convergence graphs
+- Scheduler comparison charts
+- Radar chart visualization
+- Gantt chart for DQN scheduling
+- Process waiting-time heatmap
+
+These outputs help visualize and compare scheduler efficiency.
+
+---
+
+## Author
+
+Naman Tiwari
+
+---
+
+## License
+
+This project is created for academic and educational purposes.
+
+Free to use for learning and research.
+
+---
+
+## Conclusion
+
+Traditional scheduling algorithms are effective for fixed patterns, but Reinforcement Learning enables adaptive and intelligent scheduling decisions.
+
+This project demonstrates how AI can be integrated into Operating Systems to build smarter CPU schedulers.
+"""
